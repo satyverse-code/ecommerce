@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roadmap (Simplified)</title>
+  <style>
+    :root { --fg:#111; --muted:#444; --bg:#fff; --accent:#0b6cff; }
+    html, body { margin:0; padding:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    .page { max-width: 860px; margin: 32px auto; padding: 0 20px 60px; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    h2 { font-size: 22px; margin: 28px 0 10px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+    h3 { font-size: 18px; margin: 18px 0 6px; }
+    p { margin: 8px 0; color: var(--muted); }
+    ul { margin: 8px 0 16px 22px; }
+    li { margin: 4px 0; }
+    .muted { color: var(--muted); }
+    .divider { height:1px; background:#eee; margin:28px 0; }
+    @media print {
+      .page { margin: 0; padding: 0 12mm; }
+      a { color: black; text-decoration: none; }
+      h1, h2, h3 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>Roadmap (Simplified)</h1>
+    <p class="muted">Short, plain-language outline with only the key topics.</p>
+
+    <h2>Week 01: Foundations</h2>
+    <ul>
+      <li>Monolith vs services</li>
+      <li>Set up repo, branches, docs</li>
+      <li>Base services: config, discovery, gateway, product</li>
+    </ul>
+
+    <h2>Week 02: Config Management</h2>
+    <ul>
+      <li>Keep settings outside code</li>
+      <li>Use a central config server</li>
+      <li>Profiles for dev/test/prod</li>
+    </ul>
+
+    <h2>Week 03: Service Discovery</h2>
+    <ul>
+      <li>Register services</li>
+      <li>Route by service name, not ports</li>
+    </ul>
+
+    <h2>Week 04: API Gateway</h2>
+    <ul>
+      <li>Request logs and trace IDs</li>
+      <li>Basic rate limits and error handling</li>
+    </ul>
+
+    <h2>Week 05: Domain Services I</h2>
+    <ul>
+      <li>Product, Inventory, Order basics</li>
+      <li>Validation and API docs (OpenAPI)</li>
+    </ul>
+
+    <h2>Week 06: Resilience</h2>
+    <ul>
+      <li>Circuit breaker, retries, timeouts, bulkheads</li>
+      <li>Graceful fallbacks</li>
+    </ul>
+
+    <h2>Week 07: Observability</h2>
+    <ul>
+      <li>Metrics, logs, traces</li>
+      <li>Local dashboards</li>
+    </ul>
+
+    <h2>Week 08: Security</h2>
+    <ul>
+      <li>Protect APIs with tokens (OAuth2/OIDC)</li>
+      <li>Roles and permissions</li>
+    </ul>
+
+    <h2>Week 09: Messaging</h2>
+    <ul>
+      <li>Use a broker (Kafka/RabbitMQ)</li>
+      <li>Publish events and consume them</li>
+    </ul>
+
+    <h2>Week 10: Docker &amp; Compose</h2>
+    <ul>
+      <li>Containerize services</li>
+      <li>Run the full stack locally</li>
+    </ul>
+
+    <h2>Week 11: Kubernetes Intro</h2>
+    <ul>
+      <li>Basic deploy files</li>
+      <li>Health checks and resource limits</li>
+    </ul>
+
+    <h2>Week 12: Helm &amp; Optional Cloud</h2>
+    <ul>
+      <li>Package deploy files into charts</li>
+      <li>Prepare for CI/CD and cloud rollout</li>
+    </ul>
+
+    <div class="divider"></div>
+
+    <h2>Advanced Topics (Senior/Staff)</h2>
+    <ul>
+      <li>Architecture at Scale: shared patterns, clear APIs, simple rules</li>
+      <li>Multi-Region &amp; DR: plan for outages, fast failover, acceptable data delay</li>
+      <li>Events at Scale: when to choreograph vs orchestrate; keep order and idempotency</li>
+      <li>Performance &amp; Cost: load tests, fix slow calls, track cost per request</li>
+      <li>Security &amp; Supply Chain: mTLS, secret handling, signed builds, quick patching</li>
+      <li>Platform Engineering: templates and tools that make teams productive</li>
+      <li>Reliability &amp; SLOs: define goals, alert on user impact, practice failure drills</li>
+      <li>Data &amp; Search: pick storage by needs, manage schemas, tune relevance</li>
+      <li>API Strategy: versioning, deprecation, REST vs GraphQL vs gRPC</li>
+      <li>Delivery &amp; Risk: safe rollout, canaries, fast rollback</li>
+      <li>Distributed Basics: time, retries, idempotency, consistency trade-offs</li>
+    </ul>
+  </main>
+</body>
+</html>

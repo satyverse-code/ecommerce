@@ -1,0 +1,15 @@
+target/
+.idea/
+*.iml
+*.log
+.mvn/
+.mvny
+.DS_Store
+
+# Maven
+.settings/
+.classpath
+.project
+
+# OS
+Thumbs.db
